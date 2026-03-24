@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sangchai Group — Content & Social Media Strategy 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;500;600&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#08090a; --bg2:#0e0f11; --card:#131416; --card2:#191b1e;
+  --or:#FF6B00; --or2:rgba(255,107,0,0.12); --or3:rgba(255,107,0,0.05);
+  --tx:#f0ece4; --tx2:#9a9590; --tx3:#555;
+  --bd:#1e2022; --bd2:#2a2d30;
+  --fb:#1877F2; --tt:#010101; --ln:#06C755;
+  --gr:#3fb950; --bl:#58a6ff; --ye:#e3b341; --re:#f85149;
+  --p1:#FF6B00; --p2:#3fb950; --p3:#58a6ff; --p4:#e3b341;
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--tx);font-family:'Sarabun',sans-serif;font-size:14px;line-height:1.75;overflow-x:hidden;}
+
+/* SCROLL PROGRESS */
+#sp{position:fixed;top:0;left:0;right:0;height:3px;background:var(--bd);z-index:1000;}
+#spb{height:100%;background:linear-gradient(90deg,var(--or),#ffaa00);width:0;}
+
+/* SIDEBAR */
+#sb{position:fixed;left:0;top:0;bottom:0;width:260px;background:var(--bg2);border-right:1px solid var(--bd);z-index:200;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#222 transparent;display:flex;flex-direction:column;}
+.sb-logo{padding:24px 20px 18px;border-bottom:1px solid var(--bd);}
+.sb-wordmark{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:3px;color:var(--or);}
+.sb-meta{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--tx3);margin-top:3px;}
+.sb-section{font-family:'IBM Plex Mono',monospace;font-size:8.5px;letter-spacing:2px;text-transform:uppercase;color:var(--tx3);padding:14px 20px 5px;}
+.ni{display:block;padding:8px 20px;font-size:12.5px;color:var(--tx2);text-decoration:none;border-left:2px solid transparent;transition:all .15s;}
+.ni:hover,.ni.active{color:var(--tx);border-left-color:var(--or);background:var(--or3);}
+.ni .nn{font-family:'IBM Plex Mono',monospace;font-size:9px;color:var(--tx3);margin-right:8px;}
+
+/* MAIN */
+#main{margin-left:260px;min-height:100vh;}
+.section{padding:56px 60px;border-bottom:1px solid var(--bd);}
+.section:last-child{border-bottom:none;}
+
+/* HERO */
+#hero{padding:80px 60px 64px;background:linear-gradient(135deg,var(--bg) 55%,#0d0800);border-bottom:1px solid var(--bd);position:relative;overflow:hidden;}
+#hero::before{content:'';position:absolute;top:-80px;right:-80px;width:500px;height:500px;background:radial-gradient(circle,rgba(255,107,0,0.07) 0%,transparent 65%);pointer-events:none;}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--or);margin-bottom:16px;}
+.hero-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,7vw,96px);line-height:.92;letter-spacing:2px;margin-bottom:14px;}
+.hero-title span{color:var(--or);}
+.hero-sub{font-size:15px;color:var(--tx2);max-width:600px;line-height:1.8;margin-bottom:36px;}
+.stat-row{display:flex;gap:36px;flex-wrap:wrap;}
+.stat{border-left:2px solid var(--or);padding-left:14px;}
+.stat-n{font-family:'Bebas Neue',sans-serif;font-size:32px;color:var(--or);line-height:1;}
+.stat-l{font-size:11px;color:var(--tx3);text-transform:uppercase;letter-spacing:1px;}
+
+/* SECTION HEADER */
+.sec-hd{margin-bottom:32px;}
+.sec-tag{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--or);margin-bottom:6px;}
+.sec-title{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:1.5px;color:var(--tx);line-height:1.1;margin-bottom:6px;}
+.sec-desc{font-size:13px;color:var(--tx2);max-width:660px;line-height:1.65;}
+
+/* CARDS */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.g3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;}
+.g4{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:20px;}
+.card-or{border-top:2px solid var(--or);}
+.card-gr{border-top:2px solid var(--gr);}
+.card-bl{border-top:2px solid var(--bl);}
+.card-ye{border-top:2px solid var(--ye);}
+.card-re{border-top:2px solid var(--re);}
+.card-ln{border-top:2px solid var(--ln);}
+.c-icon{font-size:22px;margin-bottom:10px;}
+.c-title{font-size:13px;font-weight:600;color:var(--tx);margin-bottom:6px;}
+.c-body{font-size:12.5px;color:var(--tx2);line-height:1.65;}
+
+/* BADGE */
+.badge{display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1px;text-transform:uppercase;padding:3px 8px;border-radius:3px;}
+.b-or{background:rgba(255,107,0,0.15);color:var(--or);border:1px solid rgba(255,107,0,0.3);}
+.b-gr{background:rgba(63,185,80,0.12);color:var(--gr);border:1px solid rgba(63,185,80,0.3);}
+.b-re{background:rgba(248,81,73,0.12);color:var(--re);border:1px solid rgba(248,81,73,0.3);}
+.b-bl{background:rgba(88,166,255,0.12);color:var(--bl);border:1px solid rgba(88,166,255,0.3);}
+.b-ye{background:rgba(227,179,65,0.12);color:var(--ye);border:1px solid rgba(227,179,65,0.3);}
+
+/* PLATFORM TAGS */
+.pt-fb{background:rgba(24,119,242,0.12);color:#60a5fa;border:1px solid rgba(24,119,242,0.25);font-family:'IBM Plex Mono',monospace;font-size:9px;padding:2px 8px;border-radius:3px;letter-spacing:.5px;}
+.pt-tt{background:rgba(255,255,255,0.08);color:#e0e0e0;border:1px solid rgba(255,255,255,0.15);font-family:'IBM Plex Mono',monospace;font-size:9px;padding:2px 8px;border-radius:3px;letter-spacing:.5px;}
+.pt-ln{background:rgba(6,199,85,0.12);color:#06C755;border:1px solid rgba(6,199,85,0.25);font-family:'IBM Plex Mono',monospace;font-size:9px;padding:2px 8px;border-radius:3px;letter-spacing:.5px;}
+
+/* PILLAR */
+.pillar{background:var(--card);border:1px solid var(--bd);border-radius:6px;overflow:hidden;margin-bottom:14px;}
+.pillar-hd{display:flex;align-items:center;gap:14px;padding:16px 20px;border-bottom:1px solid var(--bd);background:var(--card2);}
+.pillar-num{font-family:'Bebas Neue',sans-serif;font-size:38px;line-height:1;opacity:.3;flex-shrink:0;width:38px;}
+.pillar-info{flex:1;}
+.pillar-title{font-size:14px;font-weight:600;color:var(--tx);}
+.pillar-freq{font-size:11px;color:var(--tx3);font-family:'IBM Plex Mono',monospace;margin-top:2px;}
+.pillar-body{padding:16px 20px;}
+.pillar-desc{font-size:13px;color:var(--tx2);line-height:1.65;margin-bottom:12px;}
+.ex-list{display:flex;flex-direction:column;gap:6px;}
+.ex-item{font-size:12px;color:var(--tx2);padding:7px 12px;border-left:2px solid;border-radius:0 4px 4px 0;line-height:1.5;}
+
+/* TABLE */
+.tbl{width:100%;border-collapse:collapse;font-size:12.5px;}
+.tbl th{background:var(--card2);padding:10px 14px;text-align:left;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);border-bottom:1px solid var(--bd2);}
+.tbl td{padding:11px 14px;border-bottom:1px solid var(--bd);color:var(--tx2);vertical-align:top;line-height:1.55;}
+.tbl tr:last-child td{border-bottom:none;}
+.tbl tr:hover td{background:var(--or3);}
+.tbl td strong{color:var(--tx);}
+
+/* HOOK CARD */
+.hook-card{background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:16px;margin-bottom:10px;}
+.hook-row{display:flex;gap:10px;align-items:flex-start;margin-bottom:8px;}
+.hook-row:last-child{margin-bottom:0;}
+.hook-badge{font-family:'IBM Plex Mono',monospace;font-size:9px;padding:3px 8px;border-radius:3px;white-space:nowrap;align-self:flex-start;margin-top:1px;}
+.hook-text{font-size:13px;color:var(--tx2);line-height:1.55;}
+
+/* CHANNEL SECTION */
+.ch-header{display:flex;align-items:center;gap:14px;padding:20px 24px;border-bottom:1px solid var(--bd);}
+.ch-dot{width:10px;height:10px;border-radius:50%;}
+.ch-name-big{font-family:'Bebas Neue',sans-serif;font-size:24px;letter-spacing:2px;}
+.ch-role-label{font-size:11px;color:var(--tx3);font-family:'IBM Plex Mono',monospace;margin-top:2px;}
+
+/* HIGHLIGHT BOX */
+.hbox{background:linear-gradient(135deg,#0d0b08,#130d06);border:1px solid rgba(255,107,0,.2);border-radius:6px;padding:22px 26px;margin-bottom:20px;position:relative;overflow:hidden;}
+.hbox::before{content:'"';position:absolute;top:-12px;left:16px;font-family:'Bebas Neue',sans-serif;font-size:100px;color:var(--or);opacity:.06;line-height:1;}
+.hbox-label{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--or);margin-bottom:8px;}
+.hbox-text{font-size:14px;color:var(--tx);line-height:1.75;position:relative;}
+.hbox-text strong{color:var(--or);}
+
+/* INSIGHT */
+.insight{background:rgba(255,107,0,.04);border-left:3px solid var(--or);padding:13px 18px;margin:14px 0;font-size:13px;color:var(--tx2);line-height:1.65;border-radius:0 4px 4px 0;}
+.insight strong{color:var(--or);}
+
+/* CALENDAR TABS */
+.cal-tabs{display:flex;gap:0;border-bottom:1px solid var(--bd);margin-bottom:24px;}
+.cal-tab{padding:10px 20px;font-size:13px;font-weight:600;color:var(--tx2);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px;transition:all .15s;background:none;border-top:none;border-left:none;border-right:none;}
+.cal-tab:hover{color:var(--tx);}
+.cal-tab.fb.on{color:#60a5fa;border-bottom-color:#60a5fa;}
+.cal-tab.tt.on{color:#e0e0e0;border-bottom-color:#e0e0e0;}
+.cal-tab.ln.on{color:#06C755;border-bottom-color:#06C755;}
+.cal-panel{display:none;}
+.cal-panel.on{display:block;}
+
+/* CALENDAR TABLE */
+.cal-tbl{width:100%;border-collapse:collapse;}
+.cal-tbl th{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);padding:10px 12px;background:var(--card2);border-bottom:1px solid var(--bd2);text-align:left;}
+.cal-row{border-bottom:1px solid var(--bd);}
+.cal-row:last-child{border-bottom:none;}
+.cal-row:hover td{background:rgba(255,107,0,.02);}
+.cal-td{padding:12px;}
+.cal-day{font-family:'Bebas Neue',sans-serif;font-size:20px;color:var(--or);line-height:1;width:44px;}
+.cal-date-label{font-size:10px;color:var(--tx3);font-family:'IBM Plex Mono',monospace;margin-top:2px;}
+.cal-pillar-tag{font-size:10px;font-family:'IBM Plex Mono',monospace;padding:2px 8px;border-radius:3px;display:inline-block;margin-bottom:5px;font-weight:600;}
+.cal-title{font-size:13px;font-weight:600;color:var(--tx);line-height:1.4;margin-bottom:3px;}
+.cal-hook{font-size:12px;color:var(--ye);line-height:1.5;font-style:italic;margin-bottom:4px;}
+.cal-desc{font-size:12px;color:var(--tx2);line-height:1.55;}
+.cal-format{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px;}
+.fmt-tag{font-size:10px;font-family:'IBM Plex Mono',monospace;padding:2px 7px;border-radius:3px;background:var(--card2);color:var(--tx3);border:1px solid var(--bd2);}
+
+/* KPI GRID */
+.kpi-row{display:grid;grid-template-columns:180px 1fr 120px 120px;border-bottom:1px solid var(--bd);}
+.kpi-row:last-child{border-bottom:none;}
+.kc{padding:11px 13px;font-size:12.5px;color:var(--tx2);line-height:1.5;}
+.kc.hd{font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);}
+.kc.cat{font-weight:600;color:var(--tx);}
+
+/* STEP TIMELINE */
+.step{display:flex;gap:16px;padding:14px 0;border-bottom:1px solid var(--bd);}
+.step:last-child{border-bottom:none;}
+.step-n{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--or);line-height:1;flex-shrink:0;width:34px;}
+.step-title{font-size:13px;font-weight:600;color:var(--tx);margin-bottom:4px;}
+.step-body{font-size:12.5px;color:var(--tx2);line-height:1.65;}
+.step-body strong{color:var(--tx);}
+
+/* DIVIDER */
+.div-or{height:1px;background:linear-gradient(90deg,var(--or),transparent);margin:20px 0;}
+
+/* RATIO */
+.ratio-row{display:flex;align-items:center;gap:12px;margin-bottom:8px;}
+.ratio-label{font-size:12px;color:var(--tx2);min-width:180px;}
+.ratio-bg{flex:1;height:7px;background:var(--bd2);border-radius:4px;overflow:hidden;}
+.ratio-fill{height:100%;border-radius:4px;}
+
+/* PRINT / CLEAN */
+@media print{#sb,#sp{display:none;}#main{margin-left:0;}}
+@media(max-width:900px){#sb{display:none;}#main{margin-left:0;}.section{padding:36px 20px;}.g2,.g3,.g4{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div id="sp"><div id="spb"></div></div>
+
+<!-- SIDEBAR -->
+<nav id="sb">
+  <div class="sb-logo">
+    <div class="sb-wordmark">SANGCHAI GROUP</div>
+    <div class="sb-meta">Content Strategy Report · 2026</div>
+  </div>
+  <span class="sb-section">Overview</span>
+  <a class="ni active" href="#hero"><span class="nn">00</span>Cover</a>
+  <a class="ni" href="#positioning"><span class="nn">01</span>Brand Positioning</a>
+  <a class="ni" href="#audience"><span class="nn">02</span>กลุ่มเป้าหมาย</a>
+  <span class="sb-section">Content Strategy</span>
+  <a class="ni" href="#pillars"><span class="nn">03</span>4 Content Pillars</a>
+  <a class="ni" href="#hooks"><span class="nn">04</span>Hook Formula</a>
+  <span class="sb-section">Platform Strategy</span>
+  <a class="ni" href="#facebook"><span class="nn">05</span>Facebook Strategy</a>
+  <a class="ni" href="#tiktok"><span class="nn">06</span>TikTok Strategy</a>
+  <a class="ni" href="#line"><span class="nn">07</span>LINE Broadcast</a>
+  <span class="sb-section">Execution</span>
+  <a class="ni" href="#calendar"><span class="nn">08</span>30-Day Calendar</a>
+  <a class="ni" href="#kpi"><span class="nn">09</span>KPI Framework</a>
+  <a class="ni" href="#quickwin"><span class="nn">10</span>Quick Wins</a>
+</nav>
+
+<div id="main">
+
+<!-- HERO -->
+<section id="hero">
+  <div class="eyebrow">Confidential · Marketing Strategy Report · Q2 2026</div>
+  <div class="hero-title">SANGCHAI<br><span>CONTENT</span><br>STRATEGY</div>
+  <p class="hero-sub">กลยุทธ์ Content Marketing และ Social Media ครบวงจรสำหรับ Facebook, TikTok และ LINE Broadcast — ออกแบบเพื่อกลุ่มลูกค้า B2B ช่างแอร์, Dealer และผู้ใช้ทั่วไป พร้อมแผน 30 วันแบบแยกช่องทาง</p>
+  <div class="stat-row">
+    <div class="stat"><div class="stat-n">3</div><div class="stat-l">ช่องทางหลัก</div></div>
+    <div class="stat"><div class="stat-n">4</div><div class="stat-l">Content Pillars</div></div>
+    <div class="stat"><div class="stat-n">30</div><div class="stat-l">วันแผน Calendar</div></div>
+    <div class="stat"><div class="stat-n">B2B</div><div class="stat-l">Core Audience</div></div>
+  </div>
+</section>
+
+<!-- POSITIONING -->
+<section class="section" id="positioning">
+  <div class="sec-hd">
+    <div class="sec-tag">Section 01 — Brand Positioning</div>
+    <div class="sec-title">SANGCHAI คือใคร ในใจลูกค้า</div>
+    <div class="sec-desc">ก่อนทำ Content ต้องรู้ว่าต้องการให้คนจดจำ Sangchai Group ว่าอะไร — นี่คือ Position ที่ควรยึดไว้ในทุกชิ้น Content</div>
+  </div>
+
+  <div class="hbox" style="margin-bottom:24px;">
+    <div class="hbox-label">Brand Position Statement</div>
+    <div class="hbox-text">Sangchai Group คือ <strong>"ที่ปรึกษาระบบทำความเย็นอันดับ 1 สำหรับช่างอาชีพในไทย"</strong> — ไม่ใช่แค่ร้านขายอุปกรณ์แอร์ แต่คือแหล่งความรู้ สินค้าครบ และทีมที่เข้าใจงานช่างจริง ๆ</div>
+  </div>
+
+  <div class="g3" style="margin-bottom:20px;">
+    <div class="card card-or">
+      <div class="c-icon">🎯</div>
+      <div class="c-title">Before — ภาพที่เป็นอยู่</div>
+      <div class="c-body">"ร้านขายอุปกรณ์แอร์ทั่วไป ราคาโอเค มีของครบ" — ลูกค้าจำไม่ได้ว่า Sangchai ต่างจากคู่แข่งยังไง</div>
+    </div>
+    <div class="card card-gr">
+      <div class="c-icon">🚀</div>
+      <div class="c-title">After — ภาพที่ต้องการ</div>
+      <div class="c-body">"Sangchai คือ Expert ที่ช่างไว้ใจ ถามได้ทุกเรื่อง สินค้าดี มีให้เลือกทั้ง Online และ Offline"</div>
+    </div>
+    <div class="card card-bl">
+      <div class="c-icon">⚙️</div>
+      <div class="c-title">วิธีสร้างภาพนั้น</div>
+      <div class="c-body">สอนก่อน ขายทีหลัง — ทุก Content ต้องให้คุณค่ากับช่างก่อน แล้ว Sangchai จะกลายเป็น Top of Mind เอง</div>
+    </div>
+  </div>
+
+  <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;overflow:hidden;">
+    <table class="tbl">
+      <thead>
+        <tr><th>มิติ</th><th>ปัจจุบัน (ปัญหา)</th><th>เป้าหมาย (ใหม่)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Perception</strong></td><td>ร้านขายของ</td><td>ที่ปรึกษา / Expert ระบบทำความเย็น</td></tr>
+        <tr><td><strong>Content</strong></td><td>Spec / โปรสินค้า / Share แบรนด์อื่น</td><td>สอน / พิสูจน์ / ชุมชนช่าง</td></tr>
+        <tr><td><strong>Tone of Voice</strong></td><td>ทางการ / โฆษณา</td><td>ช่างคุยกับช่าง — ตรงไปตรงมา สุภาพ</td></tr>
+        <tr><td><strong>สิ่งที่คนจำได้</strong></td><td>ไม่มี Identity ชัดเจน</td><td>"Sangchai = ช่างรู้จริง หาของง่าย"</td></tr>
+        <tr><td><strong>Channel Role</strong></td><td>ทุกช่องทางทำเหมือนกัน</td><td>แต่ละช่องทางมีบทบาทต่างกันชัดเจน</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- AUDIENCE -->
+<section class="section" id="audience">
+  <div class="sec-hd">
+    <div class="sec-tag">Section 02 — Target Audience</div>
+    <div class="sec-title">4 กลุ่มเป้าหมาย แรงจูงใจต่างกัน</div>
+    <div class="sec-desc">ลูกค้าแต่ละกลุ่มต้องการ Content ต่างกัน — ต้องรู้ว่ากำลังพูดกับใครก่อนเขียนทุกโพสต์</div>
+  </div>
+
+  <div class="g2">
+    <div class="card card-or">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;">
+        <div class="c-title">🔧 ช่างแอร์ / ช่างซ่อม</div>
+        <span class="badge b-or">Priority 1</span>
+      </div>
+      <div class="c-body" style="margin-bottom:10px;">ซื้อเพราะ: ของคุณภาพดี ส่งเร็ว เชื่อถือได้<br>กังวล: ของปลอม ส่งช้า warranty ไม่ครอบคลุม<br>เสพ Content: เทคนิคช่าง, เปรียบเทียบสินค้า, ข่าวสินค้าใหม่</div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <span class="pt-fb">Facebook</span><span class="pt-tt">TikTok</span><span class="pt-ln">LINE</span>
+      </div>
+    </div>
+    <div class="card card-bl">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;">
+        <div class="c-title">🏪 ร้านค้า Dealer</div>
+        <span class="badge b-bl">Priority 2</span>
+      </div>
+      <div class="c-body" style="margin-bottom:10px;">ซื้อเพราะ: Margin ดี, มีสต็อกพร้อม, แบรนด์ขายง่าย<br>กังวล: ของค้างสต็อก, ลูกค้าของตัวเองไม่รู้จักแบรนด์<br>เสพ Content: สินค้าใหม่, โปรโมชั่น, Case Study</div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <span class="pt-ln">LINE</span><span class="pt-fb">Facebook</span>
+      </div>
+    </div>
+    <div class="card card-ye">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;">
+        <div class="c-title">🏢 บริษัท HVAC / ผู้รับเหมา</div>
+        <span class="badge b-ye">Priority 3</span>
+      </div>
+      <div class="c-body" style="margin-bottom:10px;">ซื้อเพราะ: มาตรฐาน, ราคาต่อ Volume, ส่งตรงเวลา<br>กังวล: Invoice ถูกต้อง, Warranty มาตรฐาน, Stock พร้อม<br>เสพ Content: Case Study โปรเจ็กต์, Technical Data</div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <span class="pt-fb">Facebook</span><span class="pt-ln">LINE</span>
+      </div>
+    </div>
+    <div class="card card-gr">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px;">
+        <div class="c-title">🏠 เจ้าของบ้าน / ผู้ใช้ทั่วไป</div>
+        <span class="badge b-gr">Priority 4</span>
+      </div>
+      <div class="c-body" style="margin-bottom:10px;">ซื้อเพราะ: แก้ปัญหาได้ตรงจุด, ราคายุติธรรม<br>กังวล: ใช้ไม่เป็น, ไม่รู้จะซื้ออะไร<br>เสพ Content: How-to, ก่อน/หลัง, "ทำเองได้ไหม?"</div>
+      <div style="display:flex;gap:5px;flex-wrap:wrap;">
+        <span class="pt-tt">TikTok</span><span class="pt-fb">Facebook</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="insight" style="margin-top:16px;"><strong>Key Insight:</strong> กลุ่ม B2B (ช่าง + Dealer + HVAC) คิดเป็น 80% ของรายได้ — Content ต้องให้ความสำคัญกับกลุ่มนี้เป็นหลัก แต่ Content สำหรับเจ้าของบ้านมักไปไกลบน TikTok และช่วย Brand Awareness ได้ดี</div>
+</section>
+
+<!-- PILLARS -->
+<section class="section" id="pillars">
+  <div class="sec-hd">
+    <div class="sec-tag">Section 03 — Content Pillars</div>
+    <div class="sec-title">4 CONTENT PILLARS</div>
+    <div class="sec-desc">โครงสร้าง Content ที่ทุกโพสต์ต้องอยู่ใน Pillar ใด Pillar หนึ่ง — ทำให้ Page มีเอกลักษณ์และ Algorithm ชอบ</div>
+  </div>
+
+  <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:14px 18px;margin-bottom:20px;">
+    <div style="font-size:12px;color:var(--tx3);font-family:'IBM Plex Mono',monospace;letter-spacing:1px;text-transform:uppercase;margin-bottom:10px;">สัดส่วน Content ที่ควรเป็น</div>
+    <div class="ratio-row"><div class="ratio-label">P1 ช่างรู้จริง (สอน/เทคนิค)</div><div class="ratio-bg"><div class="ratio-fill" style="width:40%;background:var(--p1);"></div></div><span style="font-size:12px;font-weight:600;color:var(--p1);min-width:40px;text-align:right;">40%</span></div>
+    <div class="ratio-row"><div class="ratio-label">P2 พิสูจน์ให้เห็น (Product Demo)</div><div class="ratio-bg"><div class="ratio-fill" style="width:25%;background:var(--p2);"></div></div><span style="font-size:12px;font-weight:600;color:var(--p2);min-width:40px;text-align:right;">25%</span></div>
+    <div class="ratio-row"><div class="ratio-label">P3 ช่างบอกช่าง (Social Proof)</div><div class="ratio-bg"><div class="ratio-fill" style="width:20%;background:var(--p3);"></div></div><span style="font-size:12px;font-weight:600;color:var(--p3);min-width:40px;text-align:right;">20%</span></div>
+    <div class="ratio-row" style="margin:0"><div class="ratio-label">P4 ข่าวสาร/โปร (Brand News)</div><div class="ratio-bg"><div class="ratio-fill" style="width:15%;background:var(--p4);"></div></div><span style="font-size:12px;font-weight:600;color:var(--p4);min-width:40px;text-align:right;">15%</span></div>
+  </div>
+
+  <!-- P1 -->
+  <div class="pillar">
+    <div class="pillar-hd">
+      <div class="pillar-num" style="color:var(--p1);">01</div>
+      <div class="pillar-info">
+        <div class="pillar-title">ช่างรู้จริง — Expert Tips & Knowledge</div>
+        <div class="pillar-freq">2×/สัปดาห์ · ทุก Platform · Priority สูงสุด</div>
+      </div>
+      <span class="badge b-or">Core Pillar</span>
+    </div>
+    <div class="pillar-body">
+      <div class="pillar-desc">สอนความรู้ที่ช่างแอร์ต้องการจริง — เทคนิคซ่อม วิธีอ่าน Spec วิธีเลือกอุปกรณ์ ปัญหาที่พบบ่อย แก้อย่างไร Content ประเภทนี้มี Save Rate และ Share Rate สูงที่สุด ช่วยให้ Sangchai กลายเป็น Authority และ Algorithm ดัน Reach ให้ฟรี</div>
+      <div class="ex-list">
+        <div class="ex-item" style="border-color:var(--p1);background:rgba(255,107,0,.04);color:var(--tx2);">"น้ำยา R32 กับ R410A ต่างกันยังไง? เลือกผิดพังแน่" — Carousel 6 สไลด์ + คลิปสั้น</div>
+        <div class="ex-item" style="border-color:var(--p1);background:rgba(255,107,0,.04);color:var(--tx2);">"แอร์น้ำไม่ออก — 3 สาเหตุที่ช่างมือใหม่มักพลาด" — TikTok 60 วิ + FB Reel</div>
+        <div class="ex-item" style="border-color:var(--p1);background:rgba(255,107,0,.04);color:var(--tx2);">"วิธีอ่าน Pressure Gauge ให้แม่น ภาพเดียวเข้าใจ" — Infographic + Short Video</div>
+        <div class="ex-item" style="border-color:var(--p1);background:rgba(255,107,0,.04);color:var(--tx2);">"5 ข้อที่ต้องเช็กก่อนเปิดตู้เย็น-แอร์ฤดูร้อน" — Series สั้น 5 ตอน</div>
+        <div class="ex-item" style="border-color:var(--p1);background:rgba(255,107,0,.04);color:var(--tx2);">"คอมเพรสเซอร์ EVI กับ Non-EVI — ช่วยอะไรและต่างกันยังไง?" — Long-form FB</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- P2 -->
+  <div class="pillar">
+    <div class="pillar-hd">
+      <div class="pillar-num" style="color:var(--p2);">02</div>
+      <div class="pillar-info">
+        <div class="pillar-title">พิสูจน์ให้เห็น — Product Proof & Demo</div>
+        <div class="pillar-freq">1–2×/สัปดาห์ · TikTok + Facebook หลัก</div>
+      </div>
+      <span class="badge b-gr">Trust Builder</span>
+    </div>
+    <div class="pillar-body">
+      <div class="pillar-desc">ไม่ใช่โฆษณา — แต่คือการพิสูจน์ว่าสินค้าดีจริงด้วยหลักฐาน Demo จริง เปรียบเทียบจริง Review จากหน้างานจริง ลูกค้าสรุปเองว่าดีแค่ไหน ไม่ต้องบอกว่า "ดีที่สุด"</div>
+      <div class="ex-list">
+        <div class="ex-item" style="border-color:var(--p2);background:rgba(63,185,80,.04);color:var(--tx2);">"เสียงคอมเพรสเซอร์ GMCC vs ทั่วไป — ฟังเองแล้วตัดสิน" — วิดีโอเปรียบเทียบ</div>
+        <div class="ex-item" style="border-color:var(--p2);background:rgba(63,185,80,.04);color:var(--tx2);">"Unbox Elitech LS200 WiFi — ช่างใช้งานได้จริงไหม? ทดสอบสด" — TikTok/Reel</div>
+        <div class="ex-item" style="border-color:var(--p2);background:rgba(63,185,80,.04);color:var(--tx2);">"ใช้ Maxcool มา 1 ปีในงานติดตั้งจริง — สภาพเป็นยังไง?" — Long Review</div>
+        <div class="ex-item" style="border-color:var(--p2);background:rgba(63,185,80,.04);color:var(--tx2);">"ท่อทองแดง Sangchai vs ทั่วไป — ตัดเทียบให้ดูสด" — Short Video Viral</div>
+        <div class="ex-item" style="border-color:var(--p2);background:rgba(63,185,80,.04);color:var(--tx2);">"Plate Heat Exchanger ทำงานยังไง? ดูสดในงานจริง" — Documentary Style</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- P3 -->
+  <div class="pillar">
+    <div class="pillar-hd">
+      <div class="pillar-num" style="color:var(--p3);">03</div>
+      <div class="pillar-info">
+        <div class="pillar-title">ช่างบอกช่าง — Social Proof & Community</div>
+        <div class="pillar-freq">1×/สัปดาห์ · Facebook Group + TikTok</div>
+      </div>
+      <span class="badge b-bl">Community</span>
+    </div>
+    <div class="pillar-body">
+      <div class="pillar-desc">ให้ลูกค้าจริงพูดแทนเรา — รีวิวจากช่าง, ผลงานที่ใช้สินค้า Sangchai, Case Study งานจริง Trust ที่สร้างจากคนจริงมีน้ำหนักมากกว่าโฆษณาแบรนด์ 10 เท่า</div>
+      <div class="ex-list">
+        <div class="ex-item" style="border-color:var(--p3);background:rgba(88,166,255,.04);color:var(--tx2);">"ช่างมนัส ใช้ Sangchai มา 5 ปี บอกว่าดียังไง — สัมภาษณ์ตรง ๆ ไม่มี Script"</div>
+        <div class="ex-item" style="border-color:var(--p3);background:rgba(88,166,255,.04);color:var(--tx2);">"โปรเจ็กต์ติดตั้ง Chiller ในอาคาร X — สินค้าทั้งหมดที่ใช้มาจาก Sangchai"</div>
+        <div class="ex-item" style="border-color:var(--p3);background:rgba(88,166,255,.04);color:var(--tx2);">"ร้าน ABC เปิด Order กับ Sangchai ทุกเดือน — บอกว่าทำไมเลือกเรา"</div>
+        <div class="ex-item" style="border-color:var(--p3);background:rgba(88,166,255,.04);color:var(--tx2);">"Challenge: โชว์งานติดตั้งของคุณ + Tag Sangchai รับ Voucher 500 บาท"</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- P4 -->
+  <div class="pillar">
+    <div class="pillar-hd">
+      <div class="pillar-num" style="color:var(--p4);">04</div>
+      <div class="pillar-info">
+        <div class="pillar-title">ข่าวสาร / โปร — Brand News & Offers</div>
+        <div class="pillar-freq">1×/สัปดาห์ · Max 15% ของ Content ทั้งหมด</div>
+      </div>
+      <span class="badge b-ye">Sales Drive</span>
+    </div>
+    <div class="pillar-body">
+      <div class="pillar-desc">โปรโมชั่น สินค้าใหม่ ข่าวสาร — แต่ต้อง Frame ว่า "มีประโยชน์กับช่าง" ไม่ใช่แค่ประกาศขาย ทุกโพสต์ P4 ต้องมี Hook และมีเนื้อหาที่ช่างอยากรู้ ไม่ใช่แค่ราคาและรุ่น</div>
+      <div class="ex-list">
+        <div class="ex-item" style="border-color:var(--p4);background:rgba(227,179,65,.04);color:var(--tx2);">"คอมเพรสเซอร์ R32 รุ่นใหม่มาแล้ว — ดีกว่ารุ่นเก่ายังไง? (ไม่ใช่แค่บอกราคา)"</div>
+        <div class="ex-item" style="border-color:var(--p4);background:rgba(227,179,65,.04);color:var(--tx2);">"สต็อก Plate HX ใหม่พึ่งมาถึง — ใช้กับงานแบบไหนได้บ้าง?"</div>
+        <div class="ex-item" style="border-color:var(--p4);background:rgba(227,179,65,.04);color:var(--tx2);">"โปรสิ้นเดือนนี้: ซื้อท่อทองแดงครบ 1,000 บาทรับส่วนลด 10% — สั่งผ่าน LINE ได้เลย"</div>
+        <div class="ex-item" style="border-color:var(--p4);background:rgba(227,179,65,.04);color:var(--tx2);">"3 สินค้าที่ช่างสั่งเยอะที่สุดเดือนนี้ — และทำไมพวกเขาเลือกตัวนี้"</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOOKS -->
+<section class="section" id="hooks">
+  <div class="sec-hd">
+    <div class="sec-tag">Section 04 — Hook Formula</div>
+    <div class="sec-title">สูตร HOOK ที่หยุดสายตา</div>
+    <div class="sec-desc">3 วินาทีแรกคือทุกอย่าง — ถ้า Hook ไม่หยุดนิ้ว ไม่มีใครอ่าน Content ที่ตามมา</div>
+  </div>
+
+  <div class="insight"><strong>กฎเดียวที่ต้องจำ:</strong> เริ่มจาก "ปัญหาของช่าง" ไม่ใช่ "ชื่อสินค้า" — ทุกครั้งที่อยากเขียน "WORKPRO รุ่นใหม่ ราคาพิเศษ..." ให้หยุดและถามว่า "ช่างจะเจอปัญหาอะไรถ้าไม่รู้เรื่องนี้?" แล้วเขียน Hook จากตรงนั้น</div>
+
+  <div style="margin-bottom:20px;">
+    <div class="hook-card">
+      <div class="hook-row">
+        <span class="hook-badge" style="background:#FCEBEB;color:#A32D2D;">❌ เดิม</span>
+        <span class="hook-text">"GMCC คอมเพรสเซอร์ตู้เย็น–ตู้แช่ มีหลายขนาด สนใจติดต่อได้เลย"</span>
+      </div>
+      <div class="hook-row">
+        <span class="hook-badge" style="background:#EAF3DE;color:#3B6D11;">✓ ใหม่</span>
+        <span class="hook-text">"คอมเพรสเซอร์ตู้เย็นที่ลูกค้าเคลม 3 รอบในปีเดียว — สาเหตุจริงคืออะไร และแก้ยังไง?"</span>
+      </div>
+    </div>
+    <div class="hook-card">
+      <div class="hook-row">
+        <span class="hook-badge" style="background:#FCEBEB;color:#A32D2D;">❌ เดิม</span>
+        <span class="hook-text">"Plate Heat Exchanger เครื่องแลกเปลี่ยนความร้อนแบบแผ่น เหมาะกับอุตสาหกรรมใดบ้าง"</span>
+      </div>
+      <div class="hook-row">
+        <span class="hook-badge" style="background:#EAF3DE;color:#3B6D11;">✓ ใหม่</span>
+        <span class="hook-text">"ทำไมโรงงานหลายแห่งถึงประหยัดค่าไฟได้ 30% หลังเปลี่ยนจาก Coil มาใช้ Plate HX?"</span>
+      </div>
+    </div>
+    <div class="hook-card">
+      <div class="hook-row">
+        <span class="hook-badge" style="background:#FCEBEB;color:#A32D2D;">❌ เดิม</span>
+        <span class="hook-text">"Pressure Switch ลำคัญไหม ถ้าไม่มีอาจทำให้คอมเพรสเซอร์พัง"</span>
+      </div>
+      <div class="hook-row">
+        <span class="hook-badge" style="background:#EAF3DE;color:#3B6D11;">✓ ใหม่</span>
+        <span class="hook-text">"คอมเพรสเซอร์พังโดยไม่มีสัญญาณเตือน? สาเหตุอาจอยู่ที่ชิ้นส่วนราคา 200 บาทชิ้นนี้"</span>
+      </div>
+    </div>
+    <div class="hook-card">
+      <div class="hook-row">
+        <span class="hook-badge" style="background:#FCEBEB;color:#A32D2D;">❌ เดิม</span>
+        <span class="hook-text">"สวัสดีวันสงกรานต์ — Sangchai หยุดทำการวันที่ 13-15 เมษายน"</span>
+      </div>
+      <div class="hook-row">
+        <span class="hook-badge" style="background:#EAF3DE;color:#3B6D11;">✓ ใหม่</span>
+        <span class="hook-text">"สงกรานต์นี้แอร์จะพังง่ายขึ้น 40% — เช็ก 3 จุดนี้ก่อนหน้าร้อนมาถึง"</span>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:18px 20px;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--or);margin-bottom:14px;">4 สูตร Hook ที่ใช้ได้เสมอ</div>
+    <div class="g2">
+      <div style="padding:12px;background:var(--card2);border-radius:5px;">
+        <div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:5px;">🔴 Mystery / เดาไหม?</div>
+        <div style="font-size:12px;color:var(--tx2);line-height:1.6;">"ช่างแอร์ 7 ใน 10 คนติดตั้งผิดจุดนี้ — คุณเป็นหนึ่งในนั้นไหม?"</div>
+      </div>
+      <div style="padding:12px;background:var(--card2);border-radius:5px;">
+        <div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:5px;">🔴 Pain Point ตรง ๆ</div>
+        <div style="font-size:12px;color:var(--tx2);line-height:1.6;">"แอร์เย็นไม่ลงแม้เติมน้ำยาแล้ว — นี่คือสาเหตุที่คุณมักมองข้าม"</div>
+      </div>
+      <div style="padding:12px;background:var(--card2);border-radius:5px;">
+        <div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:5px;">🔴 Number / ลิสต์</div>
+        <div style="font-size:12px;color:var(--tx2);line-height:1.6;">"5 ข้อที่ต้องเช็กก่อนซื้อคอมเพรสเซอร์ — ข้อ 3 คนส่วนใหญ่ไม่รู้เลย"</div>
+      </div>
+      <div style="padding:12px;background:var(--card2);border-radius:5px;">
+        <div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:5px;">🔴 VS / เปรียบเทียบ</div>
+        <div style="font-size:12px;color:var(--tx2);line-height:1.6;">"R32 vs R410A — เลือกผิดแบบนี้ทำให้แอร์อายุสั้นลงครึ่งหนึ่ง"</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FACEBOOK STRATEGY -->
+<section class="section" id="facebook">
+  <div class="sec-hd">
+    <div class="sec-tag">Section 05 — Platform Strategy</div>
+    <div class="sec-title">FACEBOOK STRATEGY</div>
+    <div class="sec-desc">Facebook คือช่องทาง Depth — สร้าง Community ช่าง, Long-form Content และ O2O ดึงคนมาที่ร้าน</div>
+  </div>
+
+  <div style="background:var(--card);border:1px solid rgba(24,119,242,.25);border-radius:6px;overflow:hidden;margin-bottom:20px;">
+    <div style="padding:16px 22px;background:rgba(24,119,242,.06);border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:12px;">
+      <div style="width:10px;height:10px;border-radius:50%;background:var(--fb);"></div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px;color:var(--tx);">FACEBOOK PAGE — Sangchai Group</div>
+      <div style="margin-left:auto;"><span class="badge" style="background:rgba(24,119,242,.15);color:#60a5fa;border:1px solid rgba(24,119,242,.3);">Community + O2O</span></div>
+    </div>
+    <div style="padding:16px 22px;">
+      <div class="g3">
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);margin-bottom:6px;">Primary Role</div><div style="font-size:13px;color:var(--tx2);">สร้าง Authority และ Community ช่างแอร์ — คนที่รู้จัก Sangchai จาก TikTok จะมาตรวจสอบความน่าเชื่อถือที่ Facebook</div></div>
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);margin-bottom:6px;">ความถี่</div><div style="font-size:13px;color:var(--tx2);">4–5 โพสต์/สัปดาห์ (จ, พ, ศ, อา) — ผสม Original + Cross-post จาก TikTok ที่ตัดมา</div></div>
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);margin-bottom:6px;">Format ที่ Works</div><div style="font-size:13px;color:var(--tx2);">Carousel Infographic, Long Video (3–8 นาที), Facebook Reel, เพิ่ม Reel จาก TikTok</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="g2" style="margin-bottom:16px;">
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--tx3);margin-bottom:12px;">Content ที่เหมาะกับ Facebook</div>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <div style="padding:10px 14px;background:var(--card);border-radius:5px;border:1px solid var(--bd);font-size:12.5px;color:var(--tx2);">📊 <strong style="color:var(--tx);">Carousel Infographic</strong> — "5 ข้อต้องรู้ก่อนซื้อคอมเพรสเซอร์" คนชอบ Save</div>
+        <div style="padding:10px 14px;background:var(--card);border-radius:5px;border:1px solid var(--bd);font-size:12.5px;color:var(--tx2);">🎥 <strong style="color:var(--tx);">Long-form Video Review</strong> — ช่างรีวิวจริง 5+ นาที สร้าง Trust สูง</div>
+        <div style="padding:10px 14px;background:var(--card);border-radius:5px;border:1px solid var(--bd);font-size:12.5px;color:var(--tx2);">💬 <strong style="color:var(--tx);">Q&A Post</strong> — "ช่างถาม Sangchai ตอบ" กระตุ้น Comment และ Engagement</div>
+        <div style="padding:10px 14px;background:var(--card);border-radius:5px;border:1px solid var(--bd);font-size:12.5px;color:var(--tx2);">📍 <strong style="color:var(--tx);">O2O Post</strong> — "มาที่ร้าน + รับส่วนลด / ดูสินค้าจริง" Drive Foot Traffic</div>
+        <div style="padding:10px 14px;background:var(--card);border-radius:5px;border:1px solid var(--bd);font-size:12.5px;color:var(--tx2);">🔁 <strong style="color:var(--tx);">Cross-post TikTok</strong> — Upload เป็น Reel Facebook แยก ไม่ใช่แค่ Share Link</div>
+      </div>
+    </div>
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--tx3);margin-bottom:12px;">สิ่งที่ต้องหยุดทำบน Facebook</div>
+      <div style="display:flex;flex-direction:column;gap:8px;">
+        <div style="padding:10px 14px;background:rgba(248,81,73,.04);border-radius:5px;border:1px solid rgba(248,81,73,.15);font-size:12.5px;color:var(--tx2);">✗ <strong style="color:var(--re);">Share โพสต์แบรนด์อื่นล้วน ๆ</strong> — เขียน Caption ใหม่ด้วย Hook ของ Sangchai เสมอ</div>
+        <div style="padding:10px 14px;background:rgba(248,81,73,.04);border-radius:5px;border:1px solid rgba(248,81,73,.15);font-size:12.5px;color:var(--tx2);">✗ <strong style="color:var(--re);">โพสต์วันหยุด / สวัสดีปีใหม่</strong> — ถ้าจะโพสต์ต้องมีประโยชน์ เช่น "ฤดูร้อนแอร์จะพัง เช็ก 3 จุดนี้"</div>
+        <div style="padding:10px 14px;background:rgba(248,81,73,.04);border-radius:5px;border:1px solid rgba(248,81,73,.15);font-size:12.5px;color:var(--tx2);">✗ <strong style="color:var(--re);">โพสต์ Spec สินค้าล้วน ๆ</strong> — ต้องมี Context ว่าใช้กับงานแบบไหน ดีกว่าคู่แข่งยังไง</div>
+        <div style="padding:10px 14px;background:rgba(248,81,73,.04);border-radius:5px;border:1px solid rgba(248,81,73,.15);font-size:12.5px;color:var(--tx2);">✗ <strong style="color:var(--re);">Post โดยไม่มี CTA</strong> — ทุกโพสต์ต้องมี CTA: ถามคำถาม / สั่งซื้อ / Line / มาที่ร้าน</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insight"><strong>Facebook O2O Strategy:</strong> ทุก Facebook Post เกี่ยวกับสินค้า ต้องมี CTA เชื่อมมาที่ร้าน เช่น "ดูสินค้าจริงได้ที่ Sangchai สาขา..." หรือ "LINE @sangchai สั่งได้เลย" — Facebook เป็น Traffic Source ให้ทั้ง Online Shop และหน้าร้าน</div>
+</section>
+
+<!-- TIKTOK STRATEGY -->
+<section class="section" id="tiktok">
+  <div class="sec-hd">
+    <div class="sec-tag">Section 06 — Platform Strategy</div>
+    <div class="sec-title">TIKTOK STRATEGY</div>
+    <div class="sec-desc">TikTok คือ Discovery Engine — คนไม่รู้จัก Sangchai มาก่อน แต่เจอ Content แล้วหยุดดู แล้วกลายเป็นลูกค้า</div>
+  </div>
+
+  <div style="background:var(--card);border:1px solid rgba(255,255,255,.12);border-radius:6px;overflow:hidden;margin-bottom:20px;">
+    <div style="padding:16px 22px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:12px;">
+      <div style="width:10px;height:10px;border-radius:50%;background:var(--tx);"></div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px;color:var(--tx);">TIKTOK — @SangchaiGroup</div>
+      <div style="margin-left:auto;"><span class="badge" style="background:rgba(255,255,255,.08);color:var(--tx2);border:1px solid var(--bd2);">Awareness + New Audience</span></div>
+    </div>
+    <div style="padding:16px 22px;">
+      <div class="g3">
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);margin-bottom:6px;">Primary Role</div><div style="font-size:13px;color:var(--tx2);">ดึง New Audience — ช่างที่ยังไม่รู้จัก Sangchai, เจ้าของบ้านที่กำลังหาช่าง, ช่างรุ่นใหม่ที่เริ่มงาน</div></div>
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);margin-bottom:6px;">ความถี่</div><div style="font-size:13px;color:var(--tx2);">3–4 คลิป/สัปดาห์ — สม่ำเสมอสำคัญกว่าจำนวน อย่า Skip สัปดาห์ Algorithm จะลดทัน</div></div>
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);margin-bottom:6px;">Format ที่ Works</div><div style="font-size:13px;color:var(--tx2);">Short Video 30–90 วิ, Hook แรง 3 วิ, Text Overlay, Talking Head, Side-by-Side Demo</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="g2" style="margin-bottom:16px;">
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--tx3);margin-bottom:12px;">TikTok Content Formula</div>
+      <div style="display:flex;flex-direction:column;gap:0;background:var(--card);border:1px solid var(--bd);border-radius:6px;overflow:hidden;">
+        <div style="padding:12px 14px;border-bottom:1px solid var(--bd);display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:22px;color:var(--or);line-height:1;min-width:28px;">0–3s</div>
+          <div><div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:2px;">HOOK — หยุดนิ้วทันที</div><div style="font-size:12px;color:var(--tx2);">ภาพน่าสนใจ หรือคำถาม หรือผลลัพธ์ที่ไม่คาดคิด</div></div>
+        </div>
+        <div style="padding:12px 14px;border-bottom:1px solid var(--bd);display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:22px;color:var(--or);line-height:1;min-width:28px;">3–15s</div>
+          <div><div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:2px;">CONTEXT — อธิบายว่ากำลังทำอะไร</div><div style="font-size:12px;color:var(--tx2);">ปัญหาคืออะไร ทำไมถึงสำคัญ ช่างเจอบ่อยแค่ไหน</div></div>
+        </div>
+        <div style="padding:12px 14px;border-bottom:1px solid var(--bd);display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:22px;color:var(--or);line-height:1;min-width:28px;">15–60s</div>
+          <div><div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:2px;">PROOF — พิสูจน์หรือสอน</div><div style="font-size:12px;color:var(--tx2);">Demo จริง, ขั้นตอนชัดเจน, ผลลัพธ์ที่เห็นได้</div></div>
+        </div>
+        <div style="padding:12px 14px;display:flex;gap:10px;align-items:flex-start;">
+          <div style="font-family:'Bebas Neue',sans-serif;font-size:22px;color:var(--or);line-height:1;min-width:28px;">60s+</div>
+          <div><div style="font-size:12px;font-weight:600;color:var(--tx);margin-bottom:2px;">CTA — กระตุ้น Comment / Follow</div><div style="font-size:12px;color:var(--tx2);">"Comment มาถ้าเจอปัญหาแบบนี้" / "สั่งได้ที่ Link Bio" / "Line @sangchai"</div></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--tx3);margin-bottom:12px;">Hashtag Strategy สำหรับ TikTok</div>
+      <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:14px;">
+        <div style="font-size:12px;color:var(--tx2);line-height:1.8;">
+          <strong style="color:var(--tx);">ทุกคลิปต้องมี 3 กลุ่ม Hashtag:</strong><br><br>
+          🔶 <strong style="color:var(--or);">Broad (Reach)</strong><br>
+          #ช่างแอร์ #แอร์บ้าน #ช่างไทย #DIY #ซ่อมแอร์<br><br>
+          🔵 <strong style="color:var(--bl);">Niche (Credibility)</strong><br>
+          #คอมเพรสเซอร์ #ระบบทำความเย็น #HVAC #น้ำยาแอร์ #ท่อทองแดง<br><br>
+          🟡 <strong style="color:var(--ye);">Brand (Own)</strong><br>
+          #SangchaiGroup #สังฆชัย #ช่างรู้จริง
+        </div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:14px;margin-top:10px;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--ye);margin-bottom:8px;">TikTok Metrics ที่สำคัญ</div>
+        <div style="font-size:12px;color:var(--tx2);line-height:1.75;">
+          ✦ <strong style="color:var(--tx);">3-sec Hold Rate</strong> — เป้า &gt; 60%<br>
+          ✦ <strong style="color:var(--tx);">Watch Time %</strong> — เป้า &gt; 50% ของคลิป<br>
+          ✦ <strong style="color:var(--tx);">Share Rate</strong> — เป้า &gt; 3% (คลิปดี คนแชร์ให้ช่างด้วยกัน)<br>
+          ✦ <strong style="color:var(--tx);">Profile Visit</strong> — คนเข้ามาดูแล้ว Click Link
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="insight"><strong>TikTok → LINE Funnel:</strong> ทุกคลิป TikTok ต้องมี CTA ให้ Add LINE OA "@sangchai" เพื่อ "รับ Catalog สินค้าใหม่ฟรี" หรือ "สอบถามราคา" — TikTok คือ Top of Funnel, LINE คือ Bottom of Funnel ที่ปิดการขาย</div>
+</section>
+
+<!-- LINE STRATEGY -->
+<section class="section" id="line">
+  <div class="sec-hd">
+    <div class="sec-tag">Section 07 — Platform Strategy</div>
+    <div class="sec-title">LINE BROADCAST STRATEGY</div>
+    <div class="sec-desc">LINE คือช่องทาง Retention และ Conversion — คนที่ Add LINE แล้วคือคนที่สนใจจริง ต้องดูแลให้ดี</div>
+  </div>
+
+  <div style="background:var(--card);border:1px solid rgba(6,199,85,.25);border-radius:6px;overflow:hidden;margin-bottom:20px;">
+    <div style="padding:16px 22px;background:rgba(6,199,85,.06);border-bottom:1px solid var(--bd);display:flex;align-items:center;gap:12px;">
+      <div style="width:10px;height:10px;border-radius:50%;background:var(--ln);"></div>
+      <div style="font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:2px;color:var(--tx);">LINE OA — @Sangchai</div>
+      <div style="margin-left:auto;"><span class="badge" style="background:rgba(6,199,85,.12);color:#06C755;border:1px solid rgba(6,199,85,.25);">CRM + Conversion</span></div>
+    </div>
+    <div style="padding:16px 22px;">
+      <div class="g3">
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);margin-bottom:6px;">Primary Role</div><div style="font-size:13px;color:var(--tx2);">ดูแลลูกค้าเดิม + ปิดการขาย — คนที่ Add LINE แล้วต้องการ "ติดต่อซื้อ" หรือ "ถามราคา" อยู่แล้ว</div></div>
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);margin-bottom:6px;">ความถี่ Broadcast</div><div style="font-size:13px;color:var(--tx2);">2×/สัปดาห์ สูงสุด — เกินนี้คนจะ Block ถ้าเนื้อหาไม่มีคุณค่าพอ</div></div>
+        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);margin-bottom:6px;">Format ที่ Works</div><div style="font-size:13px;color:var(--tx2);">Rich Message Card, Image + Caption, Coupon, Catalog Link, Quick Reply Button</div></div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;overflow:hidden;margin-bottom:16px;">
+    <div style="padding:12px 18px;background:var(--card2);border-bottom:1px solid var(--bd);font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--or);">ประเภท LINE Broadcast ทั้ง 5 แบบ</div>
+    <table class="tbl">
+      <thead><tr><th>ประเภท</th><th>เนื้อหา</th><th>ความถี่</th><th>เป้าหมาย</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Tips ช่าง</strong></td><td>เทคนิค/ความรู้สั้น ๆ ที่ช่างนำไปใช้ได้ทันที พร้อมภาพหรือ Infographic</td><td>1×/สัปดาห์</td><td>Engagement, ไม่ Block</td></tr>
+        <tr><td><strong>สินค้าใหม่</strong></td><td>สต็อกมาใหม่ พร้อมภาพ ราคา และ Quick Reply "สั่งซื้อ / ดูเพิ่ม"</td><td>2×/เดือน</td><td>Sell-in, Conversion</td></tr>
+        <tr><td><strong>โปรพิเศษ</strong></td><td>ส่วนลด / Bundle Deal เฉพาะ Member LINE เท่านั้น — สร้าง Exclusivity</td><td>1×/เดือน</td><td>Repeat Purchase</td></tr>
+        <tr><td><strong>Flash Deal</strong></td><td>โปร 24–48 ชม. เร่งด่วน สินค้าที่ต้องการ Clear Stock หรือโปรพิเศษ</td><td>2–3×/เดือน</td><td>Urgency, Volume</td></tr>
+        <tr><td><strong>Event / Roadshow</strong></td><td>แจ้งงาน Event ที่ Sangchai ไปออก หรือ Demo Day ที่ร้าน</td><td>เมื่อมี Event</td><td>O2O Foot Traffic</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="g2">
+    <div style="background:rgba(6,199,85,.04);border:1px solid rgba(6,199,85,.2);border-radius:6px;padding:16px;">
+      <div style="font-size:12px;font-weight:600;color:#06C755;margin-bottom:10px;">✓ LINE Broadcast ที่ดี</div>
+      <div style="font-size:12px;color:var(--tx2);line-height:1.8;">
+        "ทริคช่างแอร์: ก่อนเติมน้ำยา เช็กจุดนี้ก่อนเสมอ..." + ภาพ + ปุ่ม "ดูเพิ่มเติม"<br><br>
+        "สต็อก GMCC รุ่น X มาแล้ว ราคาพิเศษ ฿X,XXX — ออเดอร์ก่อนสิ้นเดือนส่งฟรีกทม."<br><br>
+        "โปร Flash Sale 24 ชม.: ท่อทองแดง 1/4" ลด 15% — กด 'สั่งเลย' ด้านล่าง"
+      </div>
+    </div>
+    <div style="background:rgba(248,81,73,.04);border:1px solid rgba(248,81,73,.2);border-radius:6px;padding:16px;">
+      <div style="font-size:12px;font-weight:600;color:var(--re);margin-bottom:10px;">✗ LINE Broadcast ที่ทำให้ Block</div>
+      <div style="font-size:12px;color:var(--tx2);line-height:1.8;">
+        ส่งทุกวันหรือมากกว่า 2×/สัปดาห์ โดยไม่มี Value<br><br>
+        Broadcast ข้อความเฉพาะตัวหนังสือ ไม่มีภาพหรือ CTA ชัดเจน<br><br>
+        ส่ง Spam โปรที่ไม่มีความเกี่ยวข้องกับ Segment ของลูกค้า
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 30-DAY CALENDAR -->
+<section class="section" id="calendar">
+  <div class="sec-hd">
+    <div class="sec-tag">Section 08 — Execution Plan</div>
+    <div class="sec-title">30-DAY CONTENT CALENDAR</div>
+    <div class="sec-desc">แผนครบ 30 วัน แยกตามช่องทาง — Facebook, TikTok และ LINE Broadcast</div>
+  </div>
+
+  <div class="cal-tabs">
+    <button class="cal-tab fb on" onclick="switchCal('fb',this)">📘 Facebook (20 โพสต์)</button>
+    <button class="cal-tab tt" onclick="switchCal('tt',this)">🎵 TikTok (16 คลิป)</button>
+    <button class="cal-tab ln" onclick="switchCal('ln',this)">💬 LINE Broadcast (8 ครั้ง)</button>
+  </div>
+
+  <!-- FACEBOOK CALENDAR -->
+  <div class="cal-panel on" id="cal-fb">
+    <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;overflow:hidden;">
+      <table class="cal-tbl">
+        <thead>
+          <tr>
+            <th style="width:60px;">วันที่</th>
+            <th style="width:90px;">Pillar</th>
+            <th>หัวข้อ / Hook</th>
+            <th>Format</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- WEEK 1 -->
+          <tr class="cal-row"><td class="cal-td" style="width:60px;"><div class="cal-day">1</div><div class="cal-date-label">จ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">R32 vs R410A — เลือกผิดทำให้แอร์อายุสั้นลงครึ่งหนึ่ง</div><div class="cal-hook">"รู้ไหมว่าการเลือกน้ำยาแอร์ผิดประเภท ทำให้คอมเพรสเซอร์เสื่อมเร็วขึ้น 2 เท่า?"</div><div class="cal-desc">Carousel 7 สไลด์: ความแตกต่าง ข้อดีข้อเสีย งานที่ใช้ได้แต่ละประเภท</div><div class="cal-format"><span class="fmt-tag">Carousel</span><span class="fmt-tag">Infographic</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">3</div><div class="cal-date-label">พ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(63,185,80,.12);color:var(--gr);">P2 พิสูจน์</span></td><td class="cal-td"><div class="cal-title">เสียงคอมเพรสเซอร์ GMCC เทียบกับแบรนด์ทั่วไป — ฟังเองแล้วตัดสิน</div><div class="cal-hook">"ไม่ต้องเชื่อคำโฆษณา — ฟังเสียงสดจากไซต์งานจริงได้เลย"</div><div class="cal-desc">วิดีโอ 3 นาที ถ่ายหน้างาน เสียงเปรียบเทียบสด + ข้อมูลเสียง dB</div><div class="cal-format"><span class="fmt-tag">Video 3 นาที</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">5</div><div class="cal-date-label">ศ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(88,166,255,.12);color:var(--bl);">P3 ช่างบอกช่าง</span></td><td class="cal-td"><div class="cal-title">ช่างมนัส ใช้ Sangchai มา 5 ปี — บอกตรง ๆ ว่าดียังไง</div><div class="cal-hook">"ไม่มี Script ไม่มีของแถม — ช่างเล่าประสบการณ์จริง"</div><div class="cal-desc">วิดีโอสัมภาษณ์ช่างลูกค้า 3–5 นาที ถ่ายที่หน้างาน</div><div class="cal-format"><span class="fmt-tag">Interview Video</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">7</div><div class="cal-date-label">อา</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(227,179,65,.12);color:var(--ye);">P4 ข่าวสาร</span></td><td class="cal-td"><div class="cal-title">สต็อกใหม่มาแล้ว — Plate Heat Exchanger รุ่นล่าสุด ใช้กับงานแบบไหน?</div><div class="cal-hook">"ไม่ใช่แค่ประกาศว่ามี — มาดูว่าช่วยประหยัดต้นทุนยังไงในงานจริง"</div><div class="cal-desc">Post สินค้า + อธิบาย Application + ราคา + ปุ่ม LINE สั่งซื้อ</div><div class="cal-format"><span class="fmt-tag">Product Post</span><span class="fmt-tag">O2O CTA</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <!-- WEEK 2 -->
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">8</div><div class="cal-date-label">จ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">วิธีอ่าน Pressure Gauge ให้แม่น — ภาพเดียวเข้าใจ</div><div class="cal-hook">"อ่านค่าผิดนิดเดียว ทำให้เติมน้ำยาผิดและพังคอมเพรสเซอร์ได้"</div><div class="cal-desc">Infographic + Short Video อธิบาย High Pressure / Low Pressure / Normal Range</div><div class="cal-format"><span class="fmt-tag">Infographic</span><span class="fmt-tag">Reel</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">10</div><div class="cal-date-label">พ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">แอร์น้ำไม่ออก — 3 สาเหตุหลักที่ช่างมือใหม่มักพลาด</div><div class="cal-hook">"ช่างที่โดนลูกค้าเรียกซ่อมซ้ำ มักพลาดจุดนี้ทั้ง 3 ข้อ"</div><div class="cal-desc">Carousel 5 สไลด์: Drain Pan อุด, ท่อ Drain งอ, Float Switch เสีย + วิธีแก้แต่ละจุด</div><div class="cal-format"><span class="fmt-tag">Carousel</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">12</div><div class="cal-date-label">ศ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(63,185,80,.12);color:var(--gr);">P2 พิสูจน์</span></td><td class="cal-td"><div class="cal-title">Unbox Elitech LS200 WiFi — ช่างใช้งานได้จริงไหม? ทดสอบสด</div><div class="cal-hook">"ซื้อมาเอง แกะกล่องเอง ทดสอบเอง — ดูผลจริง"</div><div class="cal-desc">วิดีโอ Unbox + Test Real-time อุณหภูมิ + Connection + UI App</div><div class="cal-format"><span class="fmt-tag">Video 5 นาที</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">14</div><div class="cal-date-label">อา</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(88,166,255,.12);color:var(--bl);">P3 ช่างบอกช่าง</span></td><td class="cal-td"><div class="cal-title">โปรเจ็กต์ติดตั้ง Chiller อาคาร X — ทีมช่างใช้อุปกรณ์อะไรบ้าง</div><div class="cal-hook">"ดูว่าช่างมืออาชีพในโปรเจ็กต์ใหญ่เลือกอุปกรณ์แบบไหน"</div><div class="cal-desc">Photo Story + Caption บอก Spec แต่ละชิ้น + ที่มาจาก Sangchai</div><div class="cal-format"><span class="fmt-tag">Photo Album</span><span class="fmt-tag">Case Study</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <!-- WEEK 3 -->
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">15</div><div class="cal-date-label">จ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">Pressure Switch คืออะไร และทำไมมันสำคัญที่สุดสำหรับคอมเพรสเซอร์</div><div class="cal-hook">"ชิ้นส่วนราคา 200 บาทชิ้นนี้ อาจช่วยให้คอมเพรสเซอร์ 20,000 บาทอยู่ได้นานขึ้น"</div><div class="cal-desc">อธิบาย High/Low Pressure Switch, วิธีเช็ค, วิธีตั้งค่า + สินค้าจาก Sangchai</div><div class="cal-format"><span class="fmt-tag">Educational Post</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">17</div><div class="cal-date-label">พ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(227,179,65,.12);color:var(--ye);">P4 ข่าวสาร</span></td><td class="cal-td"><div class="cal-title">3 สินค้าขายดีที่สุดเดือนนี้ — และทำไมช่างถึงเลือกตัวเหล่านี้</div><div class="cal-hook">"ไม่บอกว่าดีที่สุด แต่บอกว่าช่างสั่งเยอะที่สุดและทำไม"</div><div class="cal-desc">Post รูปสินค้า 3 ตัว + เหตุผลจากช่างจริง + ราคา + ลิ้งก์สั่งซื้อ</div><div class="cal-format"><span class="fmt-tag">Product Roundup</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">19</div><div class="cal-date-label">ศ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">วาล์วควบคุมอาคาร — เลือกผิดทำให้ระบบ HVAC ทำงานหนักขึ้น 25%</div><div class="cal-hook">"Control Valve เลือกตามขนาดท่ออย่างเดียวไม่พอ — นี่คือสิ่งที่ต้องดูเพิ่ม"</div><div class="cal-desc">บอก Cv Value, วิธีคำนวณ, ความต่างระหว่าง 2-Way และ 3-Way Valve</div><div class="cal-format"><span class="fmt-tag">Technical Post</span><span class="fmt-tag">Carousel</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">21</div><div class="cal-date-label">อา</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(63,185,80,.12);color:var(--gr);">P2 พิสูจน์</span></td><td class="cal-td"><div class="cal-title">ท่อทองแดง Sangchai vs ท่อที่ซื้อจากตลาด — ตัดเทียบให้ดูสด</div><div class="cal-hook">"ท่อราคาเดียวกันแต่ความหนาต่างกัน 0.1mm — มีผลมากกว่าที่คิด"</div><div class="cal-desc">วิดีโอ Short ตัดเปรียบเทียบความหนา + ทดสอบแรงดัน</div><div class="cal-format"><span class="fmt-tag">Demo Video</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Reel</span></div></td></tr>
+
+          <!-- WEEK 4 -->
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">22</div><div class="cal-date-label">จ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">คอมเพรสเซอร์ EVI vs Non-EVI — ต่างกันยังไง ใช้งานแบบไหน</div><div class="cal-hook">"ช่างหลายคนเลือกแบบผิดเพราะไม่รู้ความต่างของ 2 ประเภทนี้"</div><div class="cal-desc">Long Post พร้อม Diagram อธิบายการทำงาน + ตัวอย่างการใช้งานจริง</div><div class="cal-format"><span class="fmt-tag">Long Post + Diagram</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">24</div><div class="cal-date-label">พ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(88,166,255,.12);color:var(--bl);">P3 ช่างบอกช่าง</span></td><td class="cal-td"><div class="cal-title">Challenge: โชว์งานติดตั้งของคุณ + Tag Sangchai รับ Voucher 500 บาท</div><div class="cal-hook">"งานดี ๆ ควรถูกมองเห็น — Tag เราได้เลย"</div><div class="cal-desc">UGC Campaign ขอให้ช่าง Post งาน + Tag หรือ Comment ใต้โพสต์ ทีมจะเลือก Feature</div><div class="cal-format"><span class="fmt-tag">UGC Campaign</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">26</div><div class="cal-date-label">ศ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">5 ข้อต้องเช็กก่อนเซอร์วิสแอร์ทุกครั้ง — ช่างมืออาชีพทำเสมอ</div><div class="cal-hook">"ข้อที่ 4 คือสิ่งที่ช่างมือใหม่ส่วนใหญ่ข้ามไปเพราะคิดว่าไม่จำเป็น"</div><div class="cal-desc">Checklist Carousel 7 สไลด์ — Save ได้เลย ใช้งานจริงก่อนเซอร์วิสทุกครั้ง</div><div class="cal-format"><span class="fmt-tag">Checklist Carousel</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">28</div><div class="cal-date-label">อา</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(227,179,65,.12);color:var(--ye);">P4 ข่าวสาร</span></td><td class="cal-td"><div class="cal-title">สิ้นเดือน: โปร Bundle ท่อทองแดง + น้ำยาฟลักซ์ ลด 12%</div><div class="cal-hook">"ซื้อคู่กันอยู่แล้วทุกงาน — ซื้อ Bundle ประหยัดกว่าซื้อแยก 12%"</div><div class="cal-desc">ภาพ Bundle สินค้า + ราคา + สั่งผ่าน LINE / โทร / หน้าร้าน</div><div class="cal-format"><span class="fmt-tag">Promo Post</span><span class="fmt-tag">CTA</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">30</div><div class="cal-date-label">อ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(88,166,255,.12);color:var(--bl);">P3 ช่างบอกช่าง</span></td><td class="cal-td"><div class="cal-title">รีวิว + ประกาศผู้ชนะ Challenge งานดีเด่นประจำเดือน</div><div class="cal-hook">"งานดี ๆ ของช่างไทย — ภูมิใจนำเสนอ"</div><div class="cal-desc">Feature ผลงาน 3 อันดับ + ประกาศ Voucher + กระตุ้น Challenge เดือนหน้า</div><div class="cal-format"><span class="fmt-tag">Community Feature</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-fb">FB Post</span></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- TIKTOK CALENDAR -->
+  <div class="cal-panel" id="cal-tt">
+    <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;overflow:hidden;">
+      <table class="cal-tbl">
+        <thead>
+          <tr>
+            <th style="width:60px;">วันที่</th>
+            <th style="width:90px;">Pillar</th>
+            <th>หัวข้อ / Hook</th>
+            <th>Format / ระยะเวลา</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">1</div><div class="cal-date-label">จ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">R32 vs R410A — ช่างที่เลือกผิดเจออะไรบ้าง (สั้น ๆ ตรงไปตรงมา)</div><div class="cal-hook">"R32 กับ R410A — เลือกผิดทำให้แอร์เย็นช้าลง 30% ดูนี่เลย"</div><div class="cal-desc">Text Overlay + Talking Head 45 วิ อธิบายต่างกันยังไง สรุป 1 ประโยค</div><div class="cal-format"><span class="fmt-tag">45 วินาที</span><span class="fmt-tag">Text Overlay</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">3</div><div class="cal-date-label">พ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(63,185,80,.12);color:var(--gr);">P2 พิสูจน์</span></td><td class="cal-td"><div class="cal-title">ตัดท่อทองแดง 2 แบบ — เห็นความต่างทันทีด้วยตาเปล่า</div><div class="cal-hook">"ท่อราคาใกล้กัน แต่พอตัดเปรียบ... เห็นเลยว่าต่างกันมากแค่ไหน"</div><div class="cal-desc">Short Demo ตัดท่อ 2 อัน Close-up ความหนาผนัง — ไม่ต้องพูด ให้ภาพพูดแทน</div><div class="cal-format"><span class="fmt-tag">30 วินาที</span><span class="fmt-tag">Side-by-Side</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">5</div><div class="cal-date-label">ศ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">อ่าน Pressure Gauge ไม่เป็น = เติมน้ำยาผิด = คอมเพรสเซอร์พัง</div><div class="cal-hook">"มือใหม่อ่านค่านี้ผิดแทบทุกคน — ดูให้จบ Save ไว้เลย"</div><div class="cal-desc">คลิปชี้จุด Gauge พร้อม Text Overlay อธิบายแต่ละ Zone ทำไมต้องรู้</div><div class="cal-format"><span class="fmt-tag">60 วินาที</span><span class="fmt-tag">How-to</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">8</div><div class="cal-date-label">จ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(63,185,80,.12);color:var(--gr);">P2 พิสูจน์</span></td><td class="cal-td"><div class="cal-title">ลองกด Elitech LS200 WiFi ครั้งแรก — Simple จริงไหมที่บอกว่าง่าย?</div><div class="cal-hook">"แอพ App ต่อ WiFi ช่างใช้ได้จริงหรือแค่โฆษณา? ทดสอบสด"</div><div class="cal-desc">Screen Record + หน้าจอโทรศัพท์ + ปฏิกิริยาจริง ไม่มี Script</div><div class="cal-format"><span class="fmt-tag">75 วินาที</span><span class="fmt-tag">Authentic Review</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">10</div><div class="cal-date-label">พ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">แอร์น้ำไม่ออก — ทำตาม 3 ขั้นตอนนี้ก่อนโทรหาช่าง</div><div class="cal-hook">"ก่อนจ่ายค่าช่าง ลองทำสิ่งนี้ 3 อย่างก่อน อาจแก้เองได้เลย"</div><div class="cal-desc">Step-by-step ถ่ายจากหน้างาน ชี้จุดจริง Drain Pan + ท่อ + Float Switch</div><div class="cal-format"><span class="fmt-tag">90 วินาที</span><span class="fmt-tag">Step-by-step</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">12</div><div class="cal-date-label">ศ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(88,166,255,.12);color:var(--bl);">P3 ช่างบอกช่าง</span></td><td class="cal-td"><div class="cal-title">ช่างเก่าสอนช่างใหม่ — เทคนิค 1 อย่างที่เรียนรู้จากงาน 10 ปี</div><div class="cal-hook">"ถามช่างที่ทำงานมา 10 ปีว่าเรียนรู้อะไรมากที่สุด — ตอบนี้"</div><div class="cal-desc">Clip สั้น ช่างลูกค้า Sangchai แชร์ 1 เทคนิคที่ใช้จริง ไม่มี Script</div><div class="cal-format"><span class="fmt-tag">60 วินาที</span><span class="fmt-tag">User Story</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">15</div><div class="cal-date-label">จ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">Pressure Switch ชิ้นเดียวช่วยป้องกันคอมพัง — นี่คือหน้าที่จริงของมัน</div><div class="cal-hook">"ชิ้นส่วน 200 บาทชิ้นนี้ ถ้าไม่มีหรือตั้งค่าผิด คอมเพรสเซอร์พังเงียบ ๆ"</div><div class="cal-desc">ภาพ Pressure Switch จริง + อธิบาย High/Low + วิธีตรวจสอบ</div><div class="cal-format"><span class="fmt-tag">60 วินาที</span><span class="fmt-tag">Educational</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">17</div><div class="cal-date-label">พ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(63,185,80,.12);color:var(--gr);">P2 พิสูจน์</span></td><td class="cal-td"><div class="cal-title">เสียง GMCC เทียบสด — ปิดตาแล้วเดาว่าอันไหนเงียบกว่า</div><div class="cal-hook">"ปิดตา ฟัง เดา — แล้วดูว่าเดาถูกไหม"</div><div class="cal-desc">Mystery Format: เปิดเสียงทั้งคู่ก่อน ไม่โชว์ชื่อ แล้ว Reveal ตอนท้าย</div><div class="cal-format"><span class="fmt-tag">45 วินาที</span><span class="fmt-tag">Mystery Reveal</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">19</div><div class="cal-date-label">ศ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">Control Valve เลือกผิดทำให้ปั๊มทำงานหนักขึ้น 25% — นี่คือเหตุผล</div><div class="cal-hook">"ออกแบบระบบ HVAC แล้วค่าไฟแพง? อาจเป็นเพราะ Valve ไม่ Match ขนาดท่อ"</div><div class="cal-desc">อธิบาย Cv Value ง่าย ๆ พร้อมการคำนวณเบื้องต้น</div><div class="cal-format"><span class="fmt-tag">75 วินาที</span><span class="fmt-tag">Technical</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">22</div><div class="cal-date-label">จ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">ก่อนเซอร์วิสแอร์ทุกครั้ง — Checklist 5 ข้อนี้ต้องทำก่อน</div><div class="cal-hook">"ข้อ 4 คือสิ่งที่ช่างมือใหม่ข้ามเสมอ และทำให้ต้องกลับมาซ่อมซ้ำ"</div><div class="cal-desc">ถ่ายจากหน้างานจริง Step-by-step แต่ละ Check Point</div><div class="cal-format"><span class="fmt-tag">90 วินาที</span><span class="fmt-tag">Checklist</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">24</div><div class="cal-date-label">พ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(88,166,255,.12);color:var(--bl);">P3 ช่างบอกช่าง</span></td><td class="cal-td"><div class="cal-title">ช่างแชร์: งานที่ยากที่สุดที่เคยเจอ และแก้ยังไง</div><div class="cal-hook">"ช่างที่ทำงานมา 15 ปีเจอปัญหาที่แก้ไม่ได้อยู่ครั้งหนึ่ง — นี่คือเรื่องนั้น"</div><div class="cal-desc">Interview ช่างลูกค้า เล่าเรื่องจริง ไม่มีของแถม ไม่มี Script</div><div class="cal-format"><span class="fmt-tag">90 วินาที</span><span class="fmt-tag">Story</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">26</div><div class="cal-date-label">ศ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(63,185,80,.12);color:var(--gr);">P2 พิสูจน์</span></td><td class="cal-td"><div class="cal-title">Plate Heat Exchanger ทำงานยังไง? ดูของจริงในงานจริง</div><div class="cal-hook">"ถ้าไม่เคยเห็น Plate HX ทำงานสดมาก่อน ดูคลิปนี้เลย"</div><div class="cal-desc">ถ่ายหน้างานโปรเจ็กต์ที่ติดตั้งจริง อธิบาย Flow และจุดสำคัญในการติดตั้ง</div><div class="cal-format"><span class="fmt-tag">90 วินาที</span><span class="fmt-tag">Documentary</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">28</div><div class="cal-date-label">อา</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">P1 ช่างรู้จริง</span></td><td class="cal-td"><div class="cal-title">คอมเพรสเซอร์ EVI vs Non-EVI — ตอบเดียวว่าใช้ตัวไหนดี</div><div class="cal-hook">"EVI ราคาแพงกว่า 30% — แต่มีงานที่คุ้มมาก ๆ และงานที่ไม่คุ้มเลย"</div><div class="cal-desc">อธิบายสั้น ๆ ว่า EVI เหมาะกับงาน Low Ambient, งานอุณหภูมิต่ำ และไม่เหมาะกับอะไร</div><div class="cal-format"><span class="fmt-tag">60 วินาที</span><span class="fmt-tag">Q&A Style</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+
+          <tr class="cal-row"><td class="cal-td"><div class="cal-day">30</div><div class="cal-date-label">อ</div></td><td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(227,179,65,.12);color:var(--ye);">P4 ข่าวสาร</span></td><td class="cal-td"><div class="cal-title">สรุป 30 วัน: เรื่องที่ช่างถามเยอะที่สุดในเดือนนี้ — ตอบครบ</div><div class="cal-hook">"ช่างถามเข้ามาทุกวัน — เดือนนี้คำถามที่เยอะที่สุดคืออะไร?"</div><div class="cal-desc">Compilation คำถามจาก Comment เดือนที่ผ่านมา ตอบสั้น ๆ แต่ครบ</div><div class="cal-format"><span class="fmt-tag">90 วินาที</span><span class="fmt-tag">Q&A Compilation</span></div></td><td class="cal-td"><div class="cal-format"><span class="pt-tt">TikTok</span></div></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- LINE BROADCAST CALENDAR -->
+  <div class="cal-panel" id="cal-ln">
+    <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;overflow:hidden;">
+      <table class="cal-tbl">
+        <thead>
+          <tr>
+            <th style="width:80px;">วัน/วันที่</th>
+            <th style="width:100px;">ประเภท</th>
+            <th>เนื้อหา Broadcast</th>
+            <th>CTA</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="cal-row">
+            <td class="cal-td"><div class="cal-day">2</div><div class="cal-date-label">อ · สัปดาห์ 1</div></td>
+            <td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">Tips ช่าง</span></td>
+            <td class="cal-td">
+              <div class="cal-title">ทริคประจำสัปดาห์: เติมน้ำยาแอร์ให้ถูกต้อง — เช็กจุดนี้ก่อนเสมอ</div>
+              <div class="cal-desc">Rich Image Card: ภาพ Gauge + Text สั้น ๆ อธิบาย 3 จุดที่ต้องเช็กก่อนเติมน้ำยา เนื้อหาให้คุณค่า ไม่ขาย</div>
+              <div class="cal-format" style="margin-top:6px;"><span class="fmt-tag">Rich Card + Image</span></div>
+            </td>
+            <td class="cal-td"><div style="font-size:12px;color:var(--tx2);">ปุ่ม: "ดูเพิ่มเติม" → Link FB Post</div></td>
+          </tr>
+
+          <tr class="cal-row">
+            <td class="cal-td"><div class="cal-day">4</div><div class="cal-date-label">พฤ · สัปดาห์ 1</div></td>
+            <td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(63,185,80,.12);color:var(--gr);">สินค้าใหม่</span></td>
+            <td class="cal-td">
+              <div class="cal-title">มาใหม่: GMCC คอมเพรสเซอร์ R32 รุ่น X — สต็อกจำกัด</div>
+              <div class="cal-desc">ภาพสินค้า + ข้อมูลสั้น (BTU, ประสิทธิภาพ, EER) + ราคา Member LINE พิเศษกว่าทั่วไป 5%</div>
+              <div class="cal-format" style="margin-top:6px;"><span class="fmt-tag">Product Card</span></div>
+            </td>
+            <td class="cal-td"><div style="font-size:12px;color:var(--tx2);">ปุ่ม: "สั่งซื้อ" → Chat, "ดู Spec เต็ม" → Catalog</div></td>
+          </tr>
+
+          <tr class="cal-row">
+            <td class="cal-td"><div class="cal-day">9</div><div class="cal-date-label">อ · สัปดาห์ 2</div></td>
+            <td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">Tips ช่าง</span></td>
+            <td class="cal-td">
+              <div class="cal-title">ทริคประจำสัปดาห์: วิธีเก็บท่อทองแดงให้ไม่ออกซิไดซ์</div>
+              <div class="cal-desc">Infographic ง่าย ๆ วิธีเก็บรักษาท่อทองแดงให้อยู่ได้นาน + ผลกระทบถ้าเก็บผิดวิธี</div>
+              <div class="cal-format" style="margin-top:6px;"><span class="fmt-tag">Infographic Card</span></div>
+            </td>
+            <td class="cal-td"><div style="font-size:12px;color:var(--tx2);">ปุ่ม: "ดูท่อทองแดงทั้งหมด" → Catalog</div></td>
+          </tr>
+
+          <tr class="cal-row">
+            <td class="cal-td"><div class="cal-day">11</div><div class="cal-date-label">พฤ · สัปดาห์ 2</div></td>
+            <td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(248,81,73,.12);color:var(--re);">Flash Deal</span></td>
+            <td class="cal-td">
+              <div class="cal-title">⚡ Flash Deal 48 ชม.: Pressure Switch ชุดครบลด 18% — หมดแล้วหมดเลย</div>
+              <div class="cal-desc">ภาพสินค้า + Countdown Timer + ราคาปกติ vs ราคา Flash + จำนวน Stock ที่เหลือ (Limited)</div>
+              <div class="cal-format" style="margin-top:6px;"><span class="fmt-tag">Flash Sale Card</span><span class="fmt-tag">Countdown</span></div>
+            </td>
+            <td class="cal-td"><div style="font-size:12px;color:var(--tx2);">ปุ่ม: "สั่งด่วนก่อนหมด" → Direct Chat</div></td>
+          </tr>
+
+          <tr class="cal-row">
+            <td class="cal-td"><div class="cal-day">16</div><div class="cal-date-label">อ · สัปดาห์ 3</div></td>
+            <td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">Tips ช่าง</span></td>
+            <td class="cal-td">
+              <div class="cal-title">ทริคประจำสัปดาห์: อ่านค่า Subcooling และ Superheat — สัญญาณที่ช่างต้องรู้</div>
+              <div class="cal-desc">Diagram ง่าย ๆ แสดง Normal Range ของ Subcooling/Superheat + สัญญาณเตือนถ้าผิดปกติ</div>
+              <div class="cal-format" style="margin-top:6px;"><span class="fmt-tag">Technical Card</span></div>
+            </td>
+            <td class="cal-td"><div style="font-size:12px;color:var(--tx2);">ปุ่ม: "ดูอุปกรณ์วัดค่า" → Catalog</div></td>
+          </tr>
+
+          <tr class="cal-row">
+            <td class="cal-td"><div class="cal-day">18</div><div class="cal-date-label">พฤ · สัปดาห์ 3</div></td>
+            <td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(88,166,255,.12);color:var(--bl);">โปรพิเศษ</span></td>
+            <td class="cal-td">
+              <div class="cal-title">โปร Member Exclusive: ซื้อน้ำยาแอร์ครบ 3 กระป๋อง รับท่อทองแดง 1/4" ฟรี 1 ม้วน</div>
+              <div class="cal-desc">Bundle Deal เฉพาะ LINE Member — ราคาที่ไหนไม่ได้ ต้องสั่งผ่าน LINE เท่านั้น สร้าง Exclusivity ให้ Member รู้สึกพิเศษ</div>
+              <div class="cal-format" style="margin-top:6px;"><span class="fmt-tag">Bundle Deal Card</span></div>
+            </td>
+            <td class="cal-td"><div style="font-size:12px;color:var(--tx2);">ปุ่ม: "รับโปรนี้" → Chat Order Form</div></td>
+          </tr>
+
+          <tr class="cal-row">
+            <td class="cal-td"><div class="cal-day">23</div><div class="cal-date-label">อ · สัปดาห์ 4</div></td>
+            <td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(255,107,0,.12);color:var(--or);">Tips ช่าง</span></td>
+            <td class="cal-td">
+              <div class="cal-title">ทริคประจำสัปดาห์: ก่อนสิ้นเดือน — Checklist เซอร์วิสแอร์ฤดูร้อน</div>
+              <div class="cal-desc">Checklist 5 ข้อที่ควรทำก่อนฤดูร้อน + สินค้าที่ต้องเตรียม พร้อม Quick Order</div>
+              <div class="cal-format" style="margin-top:6px;"><span class="fmt-tag">Checklist Card</span></div>
+            </td>
+            <td class="cal-td"><div style="font-size:12px;color:var(--tx2);">ปุ่ม: "สั่งครบชุด" → Catalog, "คุย" → Chat</div></td>
+          </tr>
+
+          <tr class="cal-row">
+            <td class="cal-td"><div class="cal-day">25</div><div class="cal-date-label">พฤ · สัปดาห์ 4</div></td>
+            <td class="cal-td"><span class="cal-pillar-tag" style="background:rgba(248,81,73,.12);color:var(--re);">Flash Deal</span></td>
+            <td class="cal-td">
+              <div class="cal-title">⚡ โปรสิ้นเดือน: Bundle ท่อทองแดง + น้ำยาฟลักซ์ ลด 12% ส่งฟรีกทม.</div>
+              <div class="cal-desc">Flash Deal สิ้นเดือน — ช่างที่ต้องการเติม Stock ก่อนงานใหม่เดือนหน้า สั่งตอนนี้ได้เลย</div>
+              <div class="cal-format" style="margin-top:6px;"><span class="fmt-tag">End-of-Month Sale</span></div>
+            </td>
+            <td class="cal-td"><div style="font-size:12px;color:var(--tx2);">ปุ่ม: "สั่งเลย" → Chat / Call</div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="insight" style="margin-top:14px;"><strong>หมายเหตุ LINE:</strong> ส่ง Broadcast วัน อ. และ พฤ. เสมอ — เป็นวันที่ Open Rate สูงสุดสำหรับกลุ่ม B2B เพราะเป็นช่วงกลางสัปดาห์ที่ช่างวางแผนงาน ไม่ส่งวันจันทร์ (เริ่มงาน ยุ่ง) ไม่ส่งวันหยุด (ไม่ได้ทำงาน)</div>
+  </div>
+</section>
+
+<!-- KPI FRAMEWORK -->
+<section class="section" id="kpi">
+  <div class="sec-hd">
+    <div class="sec-tag">Section 09 — KPI Framework</div>
+    <div class="sec-title">วัดผลทุก Channel ทุกสัปดาห์</div>
+    <div class="sec-desc">KPI ที่ดีต้องบอกได้ว่าอะไรได้ผล อะไรต้องปรับ — ไม่ใช่แค่ยอด Like</div>
+  </div>
+
+  <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;overflow:hidden;margin-bottom:20px;">
+    <div style="padding:12px 16px;background:var(--card2);border-bottom:1px solid var(--bd);font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--or);">KPI ที่ต้องวัดแยกตามช่องทาง</div>
+    <div style="background:rgba(255,107,0,.04);padding:10px 16px;border-bottom:1px solid var(--bd);display:flex;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--tx3);">
+      <span style="min-width:180px;">Channel / KPI</span><span style="flex:1;">คำอธิบาย</span><span style="min-width:120px;">เป้า 3 เดือน</span><span style="min-width:120px;">เป้า 6 เดือน</span>
+    </div>
+    <!-- FB KPIs -->
+    <div class="kpi-row"><div class="kc cat">📘 FB Save Rate</div><div class="kc">% คนที่ Save โพสต์ P1 ต่อคนที่เห็น — สัญญาณว่า Content มีคุณค่าจริง</div><div class="kc" style="color:var(--or);">&gt; 3%</div><div class="kc" style="color:var(--gr);">&gt; 5%</div></div>
+    <div class="kpi-row"><div class="kc cat">📘 FB Share Rate</div><div class="kc">% คนแชร์ Content ให้เพื่อน — ช่างที่แชร์ให้เพื่อนช่างคือ Earned Media ฟรี</div><div class="kc" style="color:var(--or);">&gt; 2%</div><div class="kc" style="color:var(--gr);">&gt; 4%</div></div>
+    <div class="kpi-row"><div class="kc cat">📘 FB Comment Quality</div><div class="kc">Comment ที่เป็นคำถาม/แชร์ประสบการณ์ ไม่ใช่แค่ "👍 ดีมาก" — วัด % Comment ที่ Meaningful</div><div class="kc" style="color:var(--or);">&gt; 40%</div><div class="kc" style="color:var(--gr);">&gt; 60%</div></div>
+    <div class="kpi-row"><div class="kc cat">📘 FB Page Follow Growth</div><div class="kc">Follower ใหม่ต่อเดือน — วัดจาก Content-led Growth ไม่ใช่ Paid</div><div class="kc" style="color:var(--or);">+300/เดือน</div><div class="kc" style="color:var(--gr);">+600/เดือน</div></div>
+    <!-- TT KPIs -->
+    <div class="kpi-row"><div class="kc cat">🎵 TikTok 3-sec Hold</div><div class="kc">% คนที่ดูเกิน 3 วินาที — ถ้าต่ำกว่า 50% Hook ไม่แข็งพอ ต้องแก้ทันที</div><div class="kc" style="color:var(--or);">&gt; 55%</div><div class="kc" style="color:var(--gr);">&gt; 65%</div></div>
+    <div class="kpi-row"><div class="kc cat">🎵 TikTok Watch Time</div><div class="kc">% เวลาที่ดูเฉลี่ยของความยาวคลิป — เป้า 50%+ คือ Algorithm จะช่วย Push</div><div class="kc" style="color:var(--or);">&gt; 50%</div><div class="kc" style="color:var(--gr);">&gt; 60%</div></div>
+    <div class="kpi-row"><div class="kc cat">🎵 TikTok Share Rate</div><div class="kc">% Share ต่อ View — เนื้อหาที่ช่างแชร์ให้เพื่อนช่างคือ Gold Content</div><div class="kc" style="color:var(--or);">&gt; 2%</div><div class="kc" style="color:var(--gr);">&gt; 5%</div></div>
+    <div class="kpi-row"><div class="kc cat">🎵 TikTok Profile Visit</div><div class="kc">คนที่เข้ามาดู Profile หลังดูคลิป — บ่งบอกว่าสนใจ Sangchai มากพอจะหาข้อมูลเพิ่ม</div><div class="kc" style="color:var(--or);">+200/เดือน</div><div class="kc" style="color:var(--gr);">+500/เดือน</div></div>
+    <!-- LINE KPIs -->
+    <div class="kpi-row"><div class="kc cat">💬 LINE Open Rate</div><div class="kc">% คนที่เปิด Broadcast อ่าน — ถ้าต่ำกว่า 30% แสดงว่า Content ไม่ตรงความต้องการ</div><div class="kc" style="color:var(--or);">&gt; 35%</div><div class="kc" style="color:var(--gr);">&gt; 45%</div></div>
+    <div class="kpi-row"><div class="kc cat">💬 LINE Click Rate</div><div class="kc">% คนที่กด CTA Button หลังอ่าน — วัดว่า Broadcast แปลงเป็น Action จริงไหม</div><div class="kc" style="color:var(--or);">&gt; 8%</div><div class="kc" style="color:var(--gr);">&gt; 15%</div></div>
+    <div class="kpi-row"><div class="kc cat">💬 LINE → Order Rate</div><div class="kc">% คนที่ Chat หลัง Broadcast แล้วจบที่ Order — วัด ROI ตรงที่สุด</div><div class="kc" style="color:var(--or);">&gt; 5%</div><div class="kc" style="color:var(--gr);">&gt; 12%</div></div>
+    <div class="kpi-row"><div class="kc cat">💬 LINE Block Rate</div><div class="kc">% คนที่ Block หลัง Broadcast — ถ้าสูงกว่า 0.5% ต่อครั้ง ต้อง Review เนื้อหาทันที</div><div class="kc" style="color:var(--or);">&lt; 0.5%</div><div class="kc" style="color:var(--gr);">&lt; 0.3%</div></div>
+  </div>
+
+  <div class="g2">
+    <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:16px 18px;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--or);margin-bottom:12px;">Weekly Review Template</div>
+      <div style="font-size:12.5px;color:var(--tx2);line-height:1.8;">
+        ทุกวันจันทร์เช้า ทีม Content ต้องดูตัวเลขเหล่านี้:<br>
+        1. โพสต์ไหน Save Rate สูงสุด? → เขียนแบบเดียวกันอีก<br>
+        2. TikTok คลิปไหน 3-sec Hold ต่ำกว่า 40%? → แก้ Hook ใหม่<br>
+        3. LINE Broadcast ครั้งล่าสุด Open Rate เป็นยังไง? → ปรับ Subject Line<br>
+        4. มี Comment ที่เป็นคำถามดี ๆ ไหม? → ทำ Content ตอบในสัปดาห์ถัดไป
+      </div>
+    </div>
+    <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:16px 18px;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--ye);margin-bottom:12px;">สัญญาณเตือนที่ต้องแก้ทันที</div>
+      <div style="font-size:12.5px;color:var(--tx2);line-height:1.8;">
+        🔴 TikTok 3-sec Hold &lt; 40% → ต้องแก้ Hook ใหม่ทุกคลิป<br>
+        🔴 FB Save Rate &lt; 1% ใน P1 → Content ไม่ Valuable พอ<br>
+        🔴 LINE Block Rate &gt; 1% → Broadcast บ่อยเกิน หรือไม่มีคุณค่า<br>
+        🔴 Comment มีแต่ Emoji ไม่มีคำถาม → Hook กระตุ้นไม่พอ
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUICK WINS -->
+<section class="section" id="quickwin">
+  <div class="sec-hd">
+    <div class="sec-tag">Section 10 — Action Plan</div>
+    <div class="sec-title">QUICK WINS — ทำก่อน 30 วัน</div>
+    <div class="sec-desc">สิ่งที่ต้องทำทันที ไม่ต้องรอ ทีม In-house 2 คนทำได้แน่นอน</div>
+  </div>
+
+  <div style="background:var(--card);border:1px solid var(--bd);border-radius:6px;padding:16px 20px;margin-bottom:20px;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:2px;text-transform:uppercase;color:var(--or);margin-bottom:16px;">10 สิ่งที่ต้องทำใน 30 วันแรก</div>
+    <div>
+      <div class="step">
+        <div class="step-n">1</div>
+        <div><div class="step-title">เปลี่ยน Hook ทุก Post ใหม่ทันที</div><div class="step-body">โพสต์ถัดไปที่จะทำ ห้ามเริ่มด้วยชื่อสินค้า — เริ่มด้วย "ปัญหาช่าง" เสมอ วัดผลใน 2 สัปดาห์ว่า Engagement เปลี่ยนไปแค่ไหน</div></div>
+      </div>
+      <div class="step">
+        <div class="step-n">2</div>
+        <div><div class="step-title">หยุด Share โพสต์แบรนด์อื่นล้วน ๆ ทันที</div><div class="step-body">ถ้าข้อมูลจากแบรนด์อื่นมีประโยชน์ ให้เขียน Caption ใหม่ด้วย Hook ของ Sangchai ก่อนโพสต์เสมอ</div></div>
+      </div>
+      <div class="step">
+        <div class="step-n">3</div>
+        <div><div class="step-title">ถ่ายทำ P1 Series ชุดแรก 4 คลิป</div><div class="step-body"><strong>Topics:</strong> R32 vs R410A / อ่าน Pressure Gauge / แอร์น้ำไม่ออก / วิธีเก็บท่อทองแดง — ใช้โทรศัพท์ถ่ายได้เลย ไม่ต้องรออุปกรณ์ครบ ความ Authentic สำคัญกว่าความสมบูรณ์แบบ</div></div>
+      </div>
+      <div class="step">
+        <div class="step-n">4</div>
+        <div><div class="step-title">Setup LINE OA Broadcast Template</div><div class="step-body">ทำ Template Rich Card สำหรับ: Tips สัปดาห์ / สินค้าใหม่ / Flash Deal — ใช้ซ้ำได้ทุกสัปดาห์ ประหยัดเวลาทีม</div></div>
+      </div>
+      <div class="step">
+        <div class="step-n">5</div>
+        <div><div class="step-title">กำหนด Content Calendar ล่วงหน้า 2 สัปดาห์</div><div class="step-body">ทุกวันศุกร์: Plan Content 2 สัปดาห์ข้างหน้า เขียน Topic + Hook ไว้ก่อน จะ Produce ได้เร็วขึ้น 3 เท่า</div></div>
+      </div>
+      <div class="step">
+        <div class="step-n">6</div>
+        <div><div class="step-title">ขอ Testimonial จากช่างลูกค้า 3 คนแรก</div><div class="step-body">โทรหาช่างที่ซื้อประจำ ขอถ่าย Short Video 1–2 นาที ไม่มี Script ไม่มีของแถม — แค่ "ช่วยเล่าให้ฟังหน่อยว่าใช้ Sangchai มานานแค่ไหนและดียังไง"</div></div>
+      </div>
+      <div class="step">
+        <div class="step-n">7</div>
+        <div><div class="step-title">Setup TikTok Bio + LINE QR Code</div><div class="step-body">TikTok Bio ต้องมี: ชื่อชัด + "สั่งอุปกรณ์แอร์/ตู้เย็น" + LINE Link — คนที่สนใจจาก TikTok ต้องมี Path ที่ชัดในการติดต่อ</div></div>
+      </div>
+      <div class="step">
+        <div class="step-n">8</div>
+        <div><div class="step-title">ทำ Weekly Review ทุกวันจันทร์เช้า</div><div class="step-body">ดู Metrics ตาม Template ที่กำหนดไว้ ใช้เวลา 30 นาที — ตัดสินใจว่า Content ไหนทำต่อ ไหนหยุด ไม่ต้องเดา</div></div>
+      </div>
+      <div class="step">
+        <div class="step-n">9</div>
+        <div><div class="step-title">Cross-post TikTok → Facebook Reel</div><div class="step-body">ทุกคลิป TikTok ที่ทำแล้ว Upload ไป Facebook เป็น Reel แยกด้วย (ไม่ใช่แค่ Share Link) Algorithm FB จะดัน Reel ได้ดีกว่า External Link</div></div>
+      </div>
+      <div class="step" style="border:none;">
+        <div class="step-n">10</div>
+        <div><div class="step-title">วัดผลสิ้นเดือน และ Adjust แผนเดือนถัดไป</div><div class="step-body">หลัง 30 วัน ดูว่า Pillar ไหน Perform ดีที่สุด — เดือนถัดไปทำ Pillar นั้นมากขึ้น ตัด Content ที่ไม่ Work ออก ไม่มีแผนตายตัว</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Final Summary -->
+  <div style="background:linear-gradient(135deg,#0d0a07,#170f06);border:1px solid rgba(255,107,0,.25);border-radius:6px;padding:30px 36px;text-align:center;">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:3px;text-transform:uppercase;color:var(--or);margin-bottom:14px;">Bottom Line</div>
+    <div style="font-family:'Bebas Neue',sans-serif;font-size:clamp(22px,3vw,36px);letter-spacing:2px;color:var(--tx);line-height:1.2;margin-bottom:16px;">
+      SANGCHAI GROUP โตได้<br><span style="color:var(--or);">ถ้าเปลี่ยนจาก "ร้านขายของ"</span><br>เป็น "ที่ปรึกษาช่าง"
+    </div>
+    <div style="font-size:14px;color:var(--tx2);max-width:580px;margin:0 auto;line-height:1.8;">ทำสิ่งเดียว: <strong style="color:var(--tx);">สอนช่างก่อน</strong> — ทุก Content เริ่มจากปัญหาของช่าง ไม่ใช่สินค้าของเรา เมื่อช่างรู้ว่า Sangchai สอนดีและสินค้าดี เขาจะซื้อเอง บอกต่อเอง และกลับมาซื้อซ้ำเอง</div>
+  </div>
+</section>
+
+</div><!-- /main -->
+
+<script>
+// Scroll progress
+window.addEventListener('scroll',()=>{
+  const d=document.documentElement;
+  const pct=(d.scrollTop/(d.scrollHeight-d.clientHeight))*100;
+  document.getElementById('spb').style.width=pct+'%';
+  // Active nav
+  const secs=document.querySelectorAll('section[id]');
+  const navs=document.querySelectorAll('.ni');
+  let cur='';
+  secs.forEach(s=>{if(d.scrollTop>=s.offsetTop-90)cur=s.id;});
+  navs.forEach(n=>{n.classList.remove('active');if(n.getAttribute('href')==='#'+cur)n.classList.add('active');});
+});
+
+// Calendar tabs
+function switchCal(id,btn){
+  document.querySelectorAll('.cal-panel').forEach(p=>p.classList.remove('on'));
+  document.querySelectorAll('.cal-tab').forEach(t=>t.classList.remove('on'));
+  document.getElementById('cal-'+id).classList.add('on');
+  btn.classList.add('on');
+}
+</script>
+</body>
+</html>
